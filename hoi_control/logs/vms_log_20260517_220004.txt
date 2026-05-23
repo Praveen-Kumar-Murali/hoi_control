@@ -1,0 +1,527 @@
+VMS node log — saved 2026-05-17 22:00:04.624404
+Total entries: 25
+
+──────────────────────────────────────────────────────────────────────
+  solver      : task-priority | method: pseudoinverse  |  enabled: True  |  mode: position-only
+  goal_idx    : 0/5
+  BASE POSE   : x=0.000  y=-0.000  psi=-0.000
+  ARM q[1-4]  : [0.011, -0.049, -0.058, 0.000] rad
+  target(wenu): [1.200, 0.000, 0.300]
+  TF EE(wenu) : [ 0.048 -0.235  0.364]
+  FK EE(wenu) : [ 0.048 -0.235  0.365]
+  FK_vs_TF    : 0.698 mm
+  pos_source  : TF
+  err_to_goal : 1.1775 m  (EE -> final target)
+  err_to_wp   : 0.0193 m  (EE -> moving waypoint)
+  err_vec     : [0.0147 0.0092 0.0086]
+  path_alpha  : 0.010  (waypoint [ 0.063 -0.226  0.373])
+  [vx, omega] : [0.0281, 0.0280]
+  dq[1-4]     : [-0.0054  0.064   0.0128  0.    ]
+  J_cond(pos) : 7.1
+  active_lims : none
+  params      : K=0.5  yaw_k=0.30  mv=0.3  dam=0.05
+──────────────────────────────────────────────────────────────────────
+
+──────────────────────────────────────────────────────────────────────
+  solver      : task-priority | method: pseudoinverse  |  enabled: True  |  mode: position-only
+  goal_idx    : 0/5
+  BASE POSE   : x=0.000  y=-0.000  psi=-0.000
+  ARM q[1-4]  : [0.009, -0.021, -0.053, 0.000] rad
+  target(wenu): [1.200, 0.000, 0.300]
+  TF EE(wenu) : [ 0.049 -0.231  0.365]
+  FK EE(wenu) : [ 0.049 -0.231  0.366]
+  FK_vs_TF    : 0.727 mm
+  pos_source  : TF
+  err_to_goal : 1.1761 m  (EE -> final target)
+  err_to_wp   : 0.0394 m  (EE -> moving waypoint)
+  err_vec     : [0.0376 0.0099 0.0062]
+  path_alpha  : 0.031  (waypoint [ 0.086 -0.221  0.371])
+  [vx, omega] : [-0.3000, 0.5000]
+  dq[1-4]     : [ 0.0834 -0.3     0.0079  0.    ]
+  J_cond(pos) : 7.1
+  active_lims : ['q2_limits']
+  params      : K=0.5  yaw_k=0.30  mv=0.3  dam=0.05
+──────────────────────────────────────────────────────────────────────
+
+──────────────────────────────────────────────────────────────────────
+  solver      : task-priority | method: pseudoinverse  |  enabled: True  |  mode: position-only
+  goal_idx    : 0/5
+  BASE POSE   : x=0.017  y=0.000  psi=0.022
+  ARM q[1-4]  : [0.035, -0.081, -0.051, -0.000] rad
+  target(wenu): [1.200, 0.000, 0.300]
+  TF EE(wenu) : [ 0.046 -0.238  0.365]
+  FK EE(wenu) : [ 0.065 -0.238  0.365]
+  FK_vs_TF    : 19.311 mm
+  pos_source  : TF
+  err_to_goal : 1.1805 m  (EE -> final target)
+  err_to_wp   : 0.0585 m  (EE -> moving waypoint)
+  err_vec     : [0.055  0.0193 0.0055]
+  path_alpha  : 0.043  (waypoint [ 0.1   -0.219  0.37 ])
+  [vx, omega] : [0.0482, 0.0270]
+  dq[1-4]     : [-0.0059  0.0958 -0.0013  0.    ]
+  J_cond(pos) : 7.3
+  active_lims : none
+  params      : K=0.5  yaw_k=0.30  mv=0.3  dam=0.05
+──────────────────────────────────────────────────────────────────────
+
+──────────────────────────────────────────────────────────────────────
+  solver      : task-priority | method: pseudoinverse  |  enabled: True  |  mode: position-only
+  goal_idx    : 0/5
+  BASE POSE   : x=0.044  y=0.001  psi=0.031
+  ARM q[1-4]  : [0.031, -0.031, -0.051, -0.000] rad
+  target(wenu): [1.200, 0.000, 0.300]
+  TF EE(wenu) : [ 0.046 -0.238  0.365]
+  FK EE(wenu) : [ 0.095 -0.23   0.366]
+  FK_vs_TF    : 49.734 mm
+  pos_source  : TF
+  err_to_goal : 1.1805 m  (EE -> final target)
+  err_to_wp   : 0.0729 m  (EE -> moving waypoint)
+  err_vec     : [0.0694 0.0221 0.0045]
+  path_alpha  : 0.056  (waypoint [ 0.115 -0.216  0.37 ])
+  [vx, omega] : [0.0591, 0.0098]
+  dq[1-4]     : [-0.0084  0.1051 -0.0002  0.    ]
+  J_cond(pos) : 7.4
+  active_lims : none
+  params      : K=0.5  yaw_k=0.30  mv=0.3  dam=0.05
+──────────────────────────────────────────────────────────────────────
+
+──────────────────────────────────────────────────────────────────────
+  solver      : task-priority | method: pseudoinverse  |  enabled: True  |  mode: position-only
+  goal_idx    : 0/5
+  BASE POSE   : x=0.132  y=-0.002  psi=-0.091
+  ARM q[1-4]  : [0.101, -0.038, -0.051, -0.000] rad
+  target(wenu): [1.200, 0.000, 0.300]
+  TF EE(wenu) : [ 0.046 -0.238  0.365]
+  FK EE(wenu) : [ 0.138 -0.235  0.366]
+  FK_vs_TF    : 92.836 mm
+  pos_source  : TF
+  err_to_goal : 1.1805 m  (EE -> final target)
+  err_to_wp   : 0.0874 m  (EE -> moving waypoint)
+  err_vec     : [0.0837 0.025  0.0036]
+  path_alpha  : 0.068  (waypoint [ 0.129 -0.213  0.369])
+  [vx, omega] : [0.0799, -0.0490]
+  dq[1-4]     : [ 0.0063  0.1498 -0.0052  0.    ]
+  J_cond(pos) : 6.8
+  active_lims : none
+  params      : K=0.5  yaw_k=0.30  mv=0.3  dam=0.05
+──────────────────────────────────────────────────────────────────────
+
+──────────────────────────────────────────────────────────────────────
+  solver      : task-priority | method: pseudoinverse  |  enabled: True  |  mode: position-only
+  goal_idx    : 0/5
+  BASE POSE   : x=0.204  y=-0.012  psi=-0.186
+  ARM q[1-4]  : [0.123, -0.021, -0.052, -0.000] rad
+  target(wenu): [1.200, 0.000, 0.300]
+  TF EE(wenu) : [ 0.046 -0.238  0.365]
+  FK EE(wenu) : [ 0.184 -0.241  0.366]
+  FK_vs_TF    : 138.481 mm
+  pos_source  : TF
+  err_to_goal : 1.1805 m  (EE -> final target)
+  err_to_wp   : 0.1020 m  (EE -> moving waypoint)
+  err_vec     : [0.0981 0.0279 0.0027]
+  path_alpha  : 0.081  (waypoint [ 0.144 -0.21   0.368])
+  [vx, omega] : [0.0973, -0.1002]
+  dq[1-4]     : [ 0.0087  0.1555 -0.006   0.    ]
+  J_cond(pos) : 6.7
+  active_lims : none
+  params      : K=0.5  yaw_k=0.30  mv=0.3  dam=0.05
+──────────────────────────────────────────────────────────────────────
+
+──────────────────────────────────────────────────────────────────────
+  solver      : task-priority | method: pseudoinverse  |  enabled: True  |  mode: position-only
+  goal_idx    : 0/5
+  BASE POSE   : x=0.298  y=-0.037  psi=-0.335
+  ARM q[1-4]  : [0.139, -0.047, -0.053, 0.000] rad
+  target(wenu): [1.200, 0.000, 0.300]
+  TF EE(wenu) : [ 0.046 -0.238  0.365]
+  FK EE(wenu) : [ 0.239 -0.262  0.365]
+  FK_vs_TF    : 195.061 mm
+  pos_source  : TF
+  err_to_goal : 1.1805 m  (EE -> final target)
+  err_to_wp   : 0.1166 m  (EE -> moving waypoint)
+  err_vec     : [0.1125 0.0307 0.0018]
+  path_alpha  : 0.093  (waypoint [ 0.158 -0.207  0.367])
+  [vx, omega] : [0.3000, -0.5000]
+  dq[1-4]     : [ 0.038  -0.3     0.0109  0.    ]
+  J_cond(pos) : 6.7
+  active_lims : ['q2_limits']
+  params      : K=0.5  yaw_k=0.30  mv=0.3  dam=0.05
+──────────────────────────────────────────────────────────────────────
+
+──────────────────────────────────────────────────────────────────────
+  solver      : task-priority | method: pseudoinverse  |  enabled: True  |  mode: position-only
+  goal_idx    : 0/5
+  BASE POSE   : x=0.380  y=-0.071  psi=-0.473
+  ARM q[1-4]  : [0.147, -0.048, -0.056, -0.000] rad
+  target(wenu): [1.200, 0.000, 0.300]
+  TF EE(wenu) : [ 0.287 -0.286  0.365]
+  FK EE(wenu) : [ 0.288 -0.285  0.365]
+  FK_vs_TF    : 1.836 mm
+  pos_source  : TF
+  err_to_goal : 0.9591 m  (EE -> final target)
+  err_to_wp   : 0.1404 m  (EE -> moving waypoint)
+  err_vec     : [-0.1144  0.0814  0.0011]
+  path_alpha  : 0.106  (waypoint [ 0.172 -0.204  0.366])
+  [vx, omega] : [-0.0401, 0.0108]
+  dq[1-4]     : [ 0.0551  0.1864 -0.016   0.    ]
+  J_cond(pos) : 7.2
+  active_lims : none
+  params      : K=0.5  yaw_k=0.30  mv=0.3  dam=0.05
+──────────────────────────────────────────────────────────────────────
+
+──────────────────────────────────────────────────────────────────────
+  solver      : task-priority | method: pseudoinverse  |  enabled: True  |  mode: position-only
+  goal_idx    : 0/5
+  BASE POSE   : x=0.463  y=-0.111  psi=-0.478
+  ARM q[1-4]  : [0.255, -0.045, -0.058, -0.000] rad
+  target(wenu): [1.200, 0.000, 0.300]
+  TF EE(wenu) : [ 0.348 -0.307  0.364]
+  FK EE(wenu) : [ 0.352 -0.309  0.365]
+  FK_vs_TF    : 3.993 mm
+  pos_source  : TF
+  err_to_goal : 0.9083 m  (EE -> final target)
+  err_to_wp   : 0.1927 m  (EE -> moving waypoint)
+  err_vec     : [-0.161   0.1059  0.0006]
+  path_alpha  : 0.118  (waypoint [ 0.187 -0.201  0.365])
+  [vx, omega] : [0.3000, -0.4441]
+  dq[1-4]     : [ 0.3    -0.1106  0.0034  0.    ]
+  J_cond(pos) : 7.0
+  active_lims : ['q2_limits']
+  params      : K=0.5  yaw_k=0.30  mv=0.3  dam=0.05
+──────────────────────────────────────────────────────────────────────
+
+──────────────────────────────────────────────────────────────────────
+  solver      : task-priority | method: pseudoinverse  |  enabled: True  |  mode: position-only
+  goal_idx    : 0/5
+  BASE POSE   : x=0.505  y=-0.136  psi=-0.590
+  ARM q[1-4]  : [0.344, -0.036, -0.062, -0.000] rad
+  target(wenu): [1.200, 0.000, 0.300]
+  TF EE(wenu) : [ 0.357 -0.302  0.364]
+  FK EE(wenu) : [ 0.36  -0.303  0.364]
+  FK_vs_TF    : 2.967 mm
+  pos_source  : TF
+  err_to_goal : 0.8974 m  (EE -> final target)
+  err_to_wp   : 0.1873 m  (EE -> moving waypoint)
+  err_vec     : [-0.1562  0.1033  0.0003]
+  path_alpha  : 0.131  (waypoint [ 0.201 -0.199  0.364])
+  [vx, omega] : [0.3000, -0.5000]
+  dq[1-4]     : [ 0.3    -0.1738  0.0038  0.    ]
+  J_cond(pos) : 6.7
+  active_lims : ['q2_limits']
+  params      : K=0.5  yaw_k=0.30  mv=0.3  dam=0.05
+──────────────────────────────────────────────────────────────────────
+
+──────────────────────────────────────────────────────────────────────
+  solver      : task-priority | method: pseudoinverse  |  enabled: True  |  mode: position-only
+  goal_idx    : 0/5
+  BASE POSE   : x=0.513  y=-0.141  psi=-0.655
+  ARM q[1-4]  : [0.400, -0.027, -0.067, 0.000] rad
+  target(wenu): [1.200, 0.000, 0.300]
+  TF EE(wenu) : [ 0.352 -0.287  0.363]
+  FK EE(wenu) : [ 0.352 -0.286  0.363]
+  FK_vs_TF    : 1.235 mm
+  pos_source  : TF
+  err_to_goal : 0.8971 m  (EE -> final target)
+  err_to_wp   : 0.1647 m  (EE -> moving waypoint)
+  err_vec     : [-0.137   0.0914  0.    ]
+  path_alpha  : 0.143  (waypoint [ 0.215 -0.196  0.363])
+  [vx, omega] : [-0.0468, -0.0323]
+  dq[1-4]     : [ 0.0623  0.0732 -0.0134  0.    ]
+  J_cond(pos) : 6.7
+  active_lims : none
+  params      : K=0.5  yaw_k=0.30  mv=0.3  dam=0.05
+──────────────────────────────────────────────────────────────────────
+
+──────────────────────────────────────────────────────────────────────
+  solver      : task-priority | method: pseudoinverse  |  enabled: True  |  mode: position-only
+  goal_idx    : 0/5
+  BASE POSE   : x=0.535  y=-0.159  psi=-0.741
+  ARM q[1-4]  : [0.463, -0.044, -0.071, 0.000] rad
+  target(wenu): [1.200, 0.000, 0.300]
+  TF EE(wenu) : [ 0.354 -0.278  0.362]
+  FK EE(wenu) : [ 0.354 -0.277  0.363]
+  FK_vs_TF    : 0.744 mm
+  pos_source  : TF
+  err_to_goal : 0.8924 m  (EE -> final target)
+  err_to_wp   : 0.1506 m  (EE -> moving waypoint)
+  err_vec     : [-1.245e-01  8.480e-02 -1.000e-04]
+  path_alpha  : 0.156  (waypoint [ 0.23  -0.193  0.362])
+  [vx, omega] : [-0.0434, -0.0301]
+  dq[1-4]     : [ 0.05    0.0466 -0.0139  0.    ]
+  J_cond(pos) : 6.6
+  active_lims : none
+  params      : K=0.5  yaw_k=0.30  mv=0.3  dam=0.05
+──────────────────────────────────────────────────────────────────────
+
+──────────────────────────────────────────────────────────────────────
+  solver      : task-priority | method: pseudoinverse  |  enabled: True  |  mode: position-only
+  goal_idx    : 0/5
+  BASE POSE   : x=0.525  y=-0.150  psi=-0.762
+  ARM q[1-4]  : [0.492, -0.023, -0.077, 0.000] rad
+  target(wenu): [1.200, 0.000, 0.300]
+  TF EE(wenu) : [ 0.342 -0.256  0.361]
+  FK EE(wenu) : [ 0.343 -0.257  0.362]
+  FK_vs_TF    : 1.179 mm
+  pos_source  : TF
+  err_to_goal : 0.8979 m  (EE -> final target)
+  err_to_wp   : 0.1178 m  (EE -> moving waypoint)
+  err_vec     : [-0.0974  0.0663  0.    ]
+  path_alpha  : 0.168  (waypoint [ 0.244 -0.19   0.361])
+  [vx, omega] : [0.3000, -0.5000]
+  dq[1-4]     : [ 0.3    -0.2996  0.0027  0.    ]
+  J_cond(pos) : 6.6
+  active_lims : ['q2_limits']
+  params      : K=0.5  yaw_k=0.30  mv=0.3  dam=0.05
+──────────────────────────────────────────────────────────────────────
+
+──────────────────────────────────────────────────────────────────────
+  solver      : task-priority | method: pseudoinverse  |  enabled: True  |  mode: position-only
+  goal_idx    : 0/5
+  BASE POSE   : x=0.543  y=-0.167  psi=-0.834
+  ARM q[1-4]  : [0.543, -0.045, -0.082, 0.000] rad
+  target(wenu): [1.200, 0.000, 0.300]
+  TF EE(wenu) : [ 0.348 -0.251  0.361]
+  FK EE(wenu) : [ 0.348 -0.249  0.361]
+  FK_vs_TF    : 2.049 mm
+  pos_source  : TF
+  err_to_goal : 0.8906 m  (EE -> final target)
+  err_to_wp   : 0.1100 m  (EE -> moving waypoint)
+  err_vec     : [-0.0893  0.0643 -0.0003]
+  path_alpha  : 0.181  (waypoint [ 0.259 -0.187  0.36 ])
+  [vx, omega] : [-0.0257, -0.0309]
+  dq[1-4]     : [ 0.0506  0.0433 -0.0143  0.    ]
+  J_cond(pos) : 6.6
+  active_lims : none
+  params      : K=0.5  yaw_k=0.30  mv=0.3  dam=0.05
+──────────────────────────────────────────────────────────────────────
+
+──────────────────────────────────────────────────────────────────────
+  solver      : task-priority | method: pseudoinverse  |  enabled: True  |  mode: position-only
+  goal_idx    : 0/5
+  BASE POSE   : x=0.536  y=-0.160  psi=-0.850
+  ARM q[1-4]  : [0.570, -0.021, -0.089, 0.000] rad
+  target(wenu): [1.200, 0.000, 0.300]
+  TF EE(wenu) : [ 0.342 -0.234  0.36 ]
+  FK EE(wenu) : [ 0.342 -0.232  0.36 ]
+  FK_vs_TF    : 1.484 mm
+  pos_source  : TF
+  err_to_goal : 0.8914 m  (EE -> final target)
+  err_to_wp   : 0.0850 m  (EE -> moving waypoint)
+  err_vec     : [-0.069   0.0496 -0.0002]
+  path_alpha  : 0.193  (waypoint [ 0.273 -0.184  0.359])
+  [vx, omega] : [-0.0131, -0.0343]
+  dq[1-4]     : [ 0.0568  0.051  -0.0133  0.    ]
+  J_cond(pos) : 6.6
+  active_lims : none
+  params      : K=0.5  yaw_k=0.30  mv=0.3  dam=0.05
+──────────────────────────────────────────────────────────────────────
+
+──────────────────────────────────────────────────────────────────────
+  solver      : task-priority | method: pseudoinverse  |  enabled: True  |  mode: position-only
+  goal_idx    : 0/5
+  BASE POSE   : x=0.557  y=-0.184  psi=-0.923
+  ARM q[1-4]  : [0.619, -0.047, -0.093, 0.000] rad
+  target(wenu): [1.200, 0.000, 0.300]
+  TF EE(wenu) : [ 0.353 -0.233  0.359]
+  FK EE(wenu) : [ 0.354 -0.231  0.359]
+  FK_vs_TF    : 1.375 mm
+  pos_source  : TF
+  err_to_goal : 0.8800 m  (EE -> final target)
+  err_to_wp   : 0.0837 m  (EE -> moving waypoint)
+  err_vec     : [-0.0661  0.0513 -0.0003]
+  path_alpha  : 0.206  (waypoint [ 0.287 -0.181  0.358])
+  [vx, omega] : [-0.0141, -0.0349]
+  dq[1-4]     : [ 0.0546  0.0426 -0.0144  0.    ]
+  J_cond(pos) : 6.6
+  active_lims : none
+  params      : K=0.5  yaw_k=0.30  mv=0.3  dam=0.05
+──────────────────────────────────────────────────────────────────────
+
+──────────────────────────────────────────────────────────────────────
+  solver      : task-priority | method: pseudoinverse  |  enabled: True  |  mode: position-only
+  goal_idx    : 0/5
+  BASE POSE   : x=0.554  y=-0.181  psi=-0.941
+  ARM q[1-4]  : [0.648, -0.024, -0.100, 0.000] rad
+  target(wenu): [1.200, 0.000, 0.300]
+  TF EE(wenu) : [ 0.353 -0.218  0.358]
+  FK EE(wenu) : [ 0.354 -0.217  0.358]
+  FK_vs_TF    : 1.179 mm
+  pos_source  : TF
+  err_to_goal : 0.8767 m  (EE -> final target)
+  err_to_wp   : 0.0649 m  (EE -> moving waypoint)
+  err_vec     : [-0.0512  0.0398 -0.0002]
+  path_alpha  : 0.218  (waypoint [ 0.302 -0.179  0.358])
+  [vx, omega] : [-0.0047, -0.0390]
+  dq[1-4]     : [ 0.0611  0.0484 -0.0135  0.    ]
+  J_cond(pos) : 6.6
+  active_lims : none
+  params      : K=0.5  yaw_k=0.30  mv=0.3  dam=0.05
+──────────────────────────────────────────────────────────────────────
+
+──────────────────────────────────────────────────────────────────────
+  solver      : task-priority | method: pseudoinverse  |  enabled: True  |  mode: position-only
+  goal_idx    : 0/5
+  BASE POSE   : x=0.572  y=-0.206  psi=-1.008
+  ARM q[1-4]  : [0.695, -0.049, -0.105, 0.000] rad
+  target(wenu): [1.200, 0.000, 0.300]
+  TF EE(wenu) : [ 0.366 -0.219  0.357]
+  FK EE(wenu) : [ 0.367 -0.218  0.357]
+  FK_vs_TF    : 1.088 mm
+  pos_source  : TF
+  err_to_goal : 0.8639 m  (EE -> final target)
+  err_to_wp   : 0.0664 m  (EE -> moving waypoint)
+  err_vec     : [-0.0503  0.0434 -0.0003]
+  path_alpha  : 0.231  (waypoint [ 0.316 -0.176  0.357])
+  [vx, omega] : [-0.0072, -0.0400]
+  dq[1-4]     : [ 0.0599  0.0416 -0.0145  0.    ]
+  J_cond(pos) : 6.6
+  active_lims : none
+  params      : K=0.5  yaw_k=0.30  mv=0.3  dam=0.05
+──────────────────────────────────────────────────────────────────────
+
+──────────────────────────────────────────────────────────────────────
+  solver      : task-priority | method: pseudoinverse  |  enabled: True  |  mode: position-only
+  goal_idx    : 0/5
+  BASE POSE   : x=0.571  y=-0.205  psi=-1.029
+  ARM q[1-4]  : [0.726, -0.027, -0.112, -0.000] rad
+  target(wenu): [1.200, 0.000, 0.300]
+  TF EE(wenu) : [ 0.369 -0.206  0.356]
+  FK EE(wenu) : [ 0.37  -0.206  0.356]
+  FK_vs_TF    : 1.000 mm
+  pos_source  : TF
+  err_to_goal : 0.8577 m  (EE -> final target)
+  err_to_wp   : 0.0514 m  (EE -> moving waypoint)
+  err_vec     : [-0.039   0.0335 -0.0003]
+  path_alpha  : 0.243  (waypoint [ 0.33  -0.173  0.356])
+  [vx, omega] : [-0.0000, -0.0438]
+  dq[1-4]     : [ 0.0654  0.0451 -0.0136  0.    ]
+  J_cond(pos) : 6.6
+  active_lims : none
+  params      : K=0.5  yaw_k=0.30  mv=0.3  dam=0.05
+──────────────────────────────────────────────────────────────────────
+
+──────────────────────────────────────────────────────────────────────
+  solver      : task-priority | method: pseudoinverse  |  enabled: True  |  mode: position-only
+  goal_idx    : 0/5
+  BASE POSE   : x=0.586  y=-0.231  psi=-1.093
+  ARM q[1-4]  : [0.771, -0.052, -0.116, 0.000] rad
+  target(wenu): [1.200, 0.000, 0.300]
+  TF EE(wenu) : [ 0.384 -0.209  0.355]
+  FK EE(wenu) : [ 0.385 -0.209  0.355]
+  FK_vs_TF    : 0.894 mm
+  pos_source  : TF
+  err_to_goal : 0.8440 m  (EE -> final target)
+  err_to_wp   : 0.0554 m  (EE -> moving waypoint)
+  err_vec     : [-0.0395  0.0389 -0.0003]
+  path_alpha  : 0.256  (waypoint [ 0.345 -0.17   0.355])
+  [vx, omega] : [-0.0040, -0.0443]
+  dq[1-4]     : [ 0.064   0.0386 -0.0146  0.    ]
+  J_cond(pos) : 6.6
+  active_lims : none
+  params      : K=0.5  yaw_k=0.30  mv=0.3  dam=0.05
+──────────────────────────────────────────────────────────────────────
+
+──────────────────────────────────────────────────────────────────────
+  solver      : task-priority | method: pseudoinverse  |  enabled: True  |  mode: position-only
+  goal_idx    : 0/5
+  BASE POSE   : x=0.586  y=-0.231  psi=-1.116
+  ARM q[1-4]  : [0.804, -0.032, -0.123, -0.000] rad
+  target(wenu): [1.200, 0.000, 0.300]
+  TF EE(wenu) : [ 0.39  -0.197  0.354]
+  FK EE(wenu) : [ 0.391 -0.197  0.354]
+  FK_vs_TF    : 0.836 mm
+  pos_source  : TF
+  err_to_goal : 0.8357 m  (EE -> final target)
+  err_to_wp   : 0.0430 m  (EE -> moving waypoint)
+  err_vec     : [-0.0307  0.0301 -0.0003]
+  path_alpha  : 0.268  (waypoint [ 0.359 -0.167  0.354])
+  [vx, omega] : [0.0016, -0.0477]
+  dq[1-4]     : [ 0.0686  0.0406 -0.0136  0.    ]
+  J_cond(pos) : 6.6
+  active_lims : none
+  params      : K=0.5  yaw_k=0.30  mv=0.3  dam=0.05
+──────────────────────────────────────────────────────────────────────
+
+──────────────────────────────────────────────────────────────────────
+  solver      : task-priority | method: pseudoinverse  |  enabled: True  |  mode: position-only
+  goal_idx    : 0/5
+  BASE POSE   : x=0.598  y=-0.258  psi=-1.177
+  ARM q[1-4]  : [0.848, -0.057, -0.127, 0.000] rad
+  target(wenu): [1.200, 0.000, 0.300]
+  TF EE(wenu) : [ 0.405 -0.202  0.353]
+  FK EE(wenu) : [ 0.406 -0.201  0.354]
+  FK_vs_TF    : 0.731 mm
+  pos_source  : TF
+  err_to_goal : 0.8216 m  (EE -> final target)
+  err_to_wp   : 0.0489 m  (EE -> moving waypoint)
+  err_vec     : [-0.0318  0.0372 -0.0004]
+  path_alpha  : 0.281  (waypoint [ 0.373 -0.164  0.353])
+  [vx, omega] : [-0.0036, -0.0478]
+  dq[1-4]     : [ 0.0668  0.0344 -0.0146  0.    ]
+  J_cond(pos) : 6.5
+  active_lims : none
+  params      : K=0.5  yaw_k=0.30  mv=0.3  dam=0.05
+──────────────────────────────────────────────────────────────────────
+
+──────────────────────────────────────────────────────────────────────
+  solver      : task-priority | method: pseudoinverse  |  enabled: True  |  mode: position-only
+  goal_idx    : 0/5
+  BASE POSE   : x=0.597  y=-0.257  psi=-1.201
+  ARM q[1-4]  : [0.883, -0.040, -0.134, -0.000] rad
+  target(wenu): [1.200, 0.000, 0.300]
+  TF EE(wenu) : [ 0.413 -0.19   0.352]
+  FK EE(wenu) : [ 0.413 -0.19   0.353]
+  FK_vs_TF    : 0.695 mm
+  pos_source  : TF
+  err_to_goal : 0.8117 m  (EE -> final target)
+  err_to_wp   : 0.0380 m  (EE -> moving waypoint)
+  err_vec     : [-0.0248  0.0287 -0.0003]
+  path_alpha  : 0.293  (waypoint [ 0.388 -0.161  0.352])
+  [vx, omega] : [0.0009, -0.0505]
+  dq[1-4]     : [ 0.0703  0.0352 -0.0138  0.    ]
+  J_cond(pos) : 6.5
+  active_lims : none
+  params      : K=0.5  yaw_k=0.30  mv=0.3  dam=0.05
+──────────────────────────────────────────────────────────────────────
+
+──────────────────────────────────────────────────────────────────────
+  solver      : task-priority | method: pseudoinverse  |  enabled: True  |  mode: position-only
+  goal_idx    : 0/5
+  BASE POSE   : x=0.598  y=-0.258  psi=-1.227
+  ARM q[1-4]  : [0.919, -0.022, -0.141, -0.000] rad
+  target(wenu): [1.200, 0.000, 0.300]
+  TF EE(wenu) : [ 0.422 -0.181  0.351]
+  FK EE(wenu) : [ 0.422 -0.181  0.352]
+  FK_vs_TF    : 0.657 mm
+  pos_source  : TF
+  err_to_goal : 0.8007 m  (EE -> final target)
+  err_to_wp   : 0.0295 m  (EE -> moving waypoint)
+  err_vec     : [-0.0195  0.0222 -0.0002]
+  path_alpha  : 0.306  (waypoint [ 0.402 -0.159  0.351])
+  [vx, omega] : [0.0040, -0.0529]
+  dq[1-4]     : [ 0.0732  0.0351 -0.013   0.    ]
+  J_cond(pos) : 6.5
+  active_lims : none
+  params      : K=0.5  yaw_k=0.30  mv=0.3  dam=0.05
+──────────────────────────────────────────────────────────────────────
+
+──────────────────────────────────────────────────────────────────────
+  solver      : task-priority | method: pseudoinverse  |  enabled: True  |  mode: position-only
+  goal_idx    : 0/5
+  BASE POSE   : x=0.606  y=-0.282  psi=-1.283
+  ARM q[1-4]  : [0.960, -0.050, -0.146, 0.000] rad
+  target(wenu): [1.200, 0.000, 0.300]
+  TF EE(wenu) : [ 0.436 -0.186  0.351]
+  FK EE(wenu) : [ 0.437 -0.185  0.351]
+  FK_vs_TF    : 1.520 mm
+  pos_source  : TF
+  err_to_goal : 0.7878 m  (EE -> final target)
+  err_to_wp   : 0.0361 m  (EE -> moving waypoint)
+  err_vec     : [-0.0196  0.0303 -0.0004]
+  path_alpha  : 0.318  (waypoint [ 0.417 -0.156  0.35 ])
+  [vx, omega] : [-0.0015, -0.0535]
+  dq[1-4]     : [ 0.0728  0.0303 -0.0143  0.    ]
+  J_cond(pos) : 6.5
+  active_lims : none
+  params      : K=0.5  yaw_k=0.30  mv=0.3  dam=0.05
+──────────────────────────────────────────────────────────────────────
